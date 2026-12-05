@@ -1,0 +1,9 @@
+# /Emkaez Salon | F-10 Branch | Best Salon in Islamabad/
+
+Canonical Origin: https://haseeb-demo.github.io/emkaez-salon-f-10-branch-best-salon-in-islamabad
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/emkaez-salon-f-10-branch-best-salon-in-islamabad/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/emkaez-salon-f-10-branch-best-salon-in-islamabad/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/emkaez-salon-f-10-branch-best-salon-in-islamabad/robots.txt): Crawler rules and permissions.
